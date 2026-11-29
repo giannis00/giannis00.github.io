@@ -16,7 +16,7 @@ nav_order: 6
     <a href="https://haicai2026.uniwa.gr/" target="_blank"><strong>International Conference on Human-AI Collaboration and Augmented Intelligence (HAICAI 2026)</strong></a><br>
     University of West Attica, Athens, Greece, April 23–24, 2026<br>
     Oral presentation: <em>Human-AI Collaborative Frameworks for Alzheimer's Staging: Evaluating Data Requirements for Augmented Clinical Decision Support.</em><br>
-    The paper has been accepted and will appear in the Proceedings of HAICAI 2026, Springer LNNS (in press).<br>
+    Published in the Proceedings of HAICAI 2026, Springer LNNS, pp. 78-85. <a href="https://doi.org/10.1007/978-3-032-42258-3_12" target="_blank">doi:10.1007/978-3-032-42258-3_12</a><br>
     <a href="https://haicai2026.uniwa.gr/wp-content/uploads/2026/04/HAICAI_2026_Program_v1.1.2.pdf" target="_blank">Conference programme</a> (Day 2, April 24, 2026)
   </p>
 </div>
