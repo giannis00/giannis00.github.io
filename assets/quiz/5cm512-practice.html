@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>5CM512 Practice Quiz</title>
+<style>
+body{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;max-width:560px;margin:40px auto;padding:0 20px;color:#1d2b3a;line-height:1.5}
+h1{font-size:1.35rem;margin-bottom:.3rem}
+p{margin:.6rem 0}
+a.btn{display:block;margin:10px 0;padding:14px;border-radius:10px;background:#0f6b6b;color:#fff;text-decoration:none;text-align:center;font-weight:600}
+.small{font-size:.9rem;color:#556}
+</style>
+</head>
+<body>
+<h1>5CM512 Practice Quiz (simulation)</h1>
+<p>Opening a random practice set. Sign in with your Mediterranean College account.</p>
+<p class="small">If nothing happens, choose a set below. You can repeat the quiz as many times as you like. Each visit opens a different set.</p>
+<div id="sets"></div>
+<script>
+const L = [
+ "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=_v8HquUCsEakJv7LtvKkYGkv3NdpVo1Nmnw8wqNTrD1UOVlOTDhOVDJIN1NDUzdGTTg4RENDQVpVVi4u",
+ "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=_v8HquUCsEakJv7LtvKkYGkv3NdpVo1Nmnw8wqNTrD1UQlg2NEw4QkE0OUhJUE1GSkRHNExDUEE2Qi4u",
+ "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=_v8HquUCsEakJv7LtvKkYGkv3NdpVo1Nmnw8wqNTrD1UREFDNzc5QjIxRkw1T1FKNzJWQ0xLS1IwMS4u",
+ "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=_v8HquUCsEakJv7LtvKkYGkv3NdpVo1Nmnw8wqNTrD1URDQ2VU1LQlBTVEQwOFRSQzBBWldEVEozNC4u",
+ "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=_v8HquUCsEakJv7LtvKkYGkv3NdpVo1Nmnw8wqNTrD1URFRSWE1YQkRVQkVBSE1KT1RPTkc4V0NEVy4u",
+ "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=_v8HquUCsEakJv7LtvKkYGkv3NdpVo1Nmnw8wqNTrD1UNERDSFdKU1dXMlEyS1QxU0JYMFdDNEtINy4u"
+]
+const box = document.getElementById("sets")
+L.forEach((u, i) => { const a = document.createElement("a"); a.className = "btn"; a.href = u; a.textContent = "Practice set " + (i + 1); box.appendChild(a) })
+let last = -1
+try { last = parseInt(localStorage.getItem("q5cm512last") || "-1") } catch (e) {}
+let k = Math.floor(Math.random() * L.length)
+if (L.length > 1) { while (k === last) { k = Math.floor(Math.random() * L.length) } }
+try { localStorage.setItem("q5cm512last", String(k)) } catch (e) {}
+setTimeout(() => { location.href = L[k] }, 600)
+</script>
+</body>
+</html>
