@@ -25,7 +25,7 @@ MSc in Big Data Analytics, Mediterranean College / University of Derby. Combined
 
 ## BSc dissertations
 
-**Vasileios Eirinaios Chanoutsos** — *Security Comparison of Smart Contracts in Sui and Other Blockchains* (2026)
+**Vasileios Eirinaios Chanoutsos** — *Security Comparison of Smart Contracts in Sui vs. Other Blockchains* (2026)
 BSc (Hons) Computer Science, Mediterranean College / University of Derby. Systematic security analysis comparing Move/Sui smart contracts against Solidity/EVM equivalents across multiple vulnerability classes.
 [PDF](/assets/theses/chanoutsos-2026-bsc-sui-security.pdf)
 
