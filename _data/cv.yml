@@ -8,8 +8,9 @@ cv:
   summary: >
     PhD candidate in Deep Learning at AUTH, and Accredited Lecturer at Mediterranean College,
     Athens (School of Computing), an accredited partner of the University of Derby (UK),
-    teaching University of Derby AI and Data Science modules. Research spans applied deep
-    learning, medical AI, deep learning in physics & astronomy, and AI & blockchain.
+    teaching University of Derby AI and Data Science modules. Research focuses on deep learning
+    architectures, with interests in scientific machine learning, reinforcement learning and
+    physical AI, and applied work in medical AI and AI for blockchain.
 
   social_networks:
     - network: GitHub
@@ -48,8 +49,12 @@ cv:
           - "Leading the SuiHub Athens / Mediterranean College applied-research collaboration (AI & blockchain)."
 
     Research Interests:
-      - label: Areas
-        details: Applied Deep Learning; Medical AI & Computer-Aided Diagnosis; Deep Learning in Physics & Astronomy; AI & Blockchain Applications
+      - label: Primary
+        details: Deep Learning Architectures
+      - label: Secondary
+        details: Scientific Machine Learning, Reinforcement Learning, Physical AI
+      - label: Applied work
+        details: Medical AI & Computer-Aided Diagnosis, AI for Blockchain
 
     "Publications (* supervised student, † supervising author)":
       - title: "ΦasmaNet: A Staged Spectral Token-Refinement Architecture for Fast Gravitational-Wave Signal-to-Noise Ratio Prediction"
